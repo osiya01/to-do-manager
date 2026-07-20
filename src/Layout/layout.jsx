@@ -54,7 +54,7 @@ const Layout = () => {
                       : "text-gray-600"
                 }
               >
-                Create Task
+                Create
               </NavLink>
             </li>
 

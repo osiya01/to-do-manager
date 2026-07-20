@@ -1,5 +1,6 @@
 import { useState } from "react";
 import useTodoStore from "../store/todoStore";
+import CreateIcon from "@mui/icons-material/Create";
 
 const Home = () => {
   const [search, setSearch] = useState("");
@@ -115,7 +116,7 @@ const Home = () => {
                     onClick={() => startEditing(task)}
                     className="text-xl text-gray-400 transition hover:text-blue-500"
                   >
-                    ✏️
+                    <CreateIcon />
                   </button>
                 </>
               )}
